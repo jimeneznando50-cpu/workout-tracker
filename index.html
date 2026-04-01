@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Workout Tracker</title>
+  <meta name="description" content="Tracker de calistenia personal">
+  <meta name="theme-color" content="#7F77DD">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <nav class="navbar">
+      <span class="nav-logo">Workout</span>
+      <div class="nav-tabs">
+        <button class="nav-btn active" data-view="today">Hoy</button>
+        <button class="nav-btn" data-view="history">Historial</button>
+        <button class="nav-btn" data-view="progress">Progreso</button>
+        <button class="nav-btn" data-view="settings">Rutina</button>
+      </div>
+    </nav>
+    <main id="main-content"></main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
